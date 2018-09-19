@@ -5,13 +5,9 @@ The label must be uppercase and immediately followed by a colon (:).
 Separate the first line of the paragraph from the label by a single space.
 
 * NOTE
-
 * TIP
-
 * IMPORTANT
-
 * CAUTION
-
 * WARNING
 
 

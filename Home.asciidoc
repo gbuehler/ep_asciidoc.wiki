@@ -1,0 +1,3 @@
+Welcome to the ep_asciidoc wiki!
+
+Rules for Styles

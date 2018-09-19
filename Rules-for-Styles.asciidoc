@@ -18,6 +18,7 @@ Separate the first line of the paragraph from the label by a single space.
 
 == Replacements
 
+.Table Replacements
 |===
 |Name |Syntax |Unicode Replacement |Rendered |Notes
 |Copyright |(C) |&#169; |© |
